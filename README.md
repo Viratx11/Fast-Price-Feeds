@@ -20,7 +20,7 @@ Text-Chat : Supports Textchat with users and sign up to via their Browser wallet
 ## Installation 
 To set up FastPriceFeeds locally, follow these steps: 
 1.	Clone the repository:
-```git clone https://github.com/Cypher-CP0/FastPriceFeeds.git```
+```git clone https://github.com/Viratx11/Fast-Price-Feeds.git```
 2.	Navigate to the project directory:
 ```cd FastPriceFeeds```
 3.	Install dependencies:
